@@ -37,12 +37,13 @@ public class GameController : MonoBehaviour
     }
 
     public void RespawnCans()
-    {
+    {   
         foreach (GameObject can in _cansToRespawn)
         {
             if (can != null)
             {
                 can.GetComponent<RespawnLata>().Respawn();
+                _cans.Add(can);
             }
         }
         _cansToRespawn.Clear();

@@ -14,7 +14,7 @@ public class RespawnLata : MonoBehaviour
     }
 
     public void Respawn()
-    {
+    {   
         transform.SetPositionAndRotation(posicionInicial, rotacionInicial);
 
         rb.linearVelocity = Vector3.zero;

@@ -52,7 +52,7 @@ MonoBehaviour:
   - {fileID: -7253547205323413278}
   - {fileID: 7268346905096644099}
   customLoaderName: 
-  m_renderMode: 1
+  m_renderMode: 0
   m_latencyOptimization: 0
   m_autoColorSubmissionMode: 1
   m_colorSubmissionModes:
@@ -278,7 +278,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b7365b139f7aec43b23d26b7a48b5a6, type: 3}
   m_Name: MetaQuestTouchPlusControllerProfile Android
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.Interactions.MetaQuestTouchPlusControllerProfile
-  m_enabled: 0
+  m_enabled: 1
   nameUi: Meta Quest Touch Plus Controller Profile
   version: 0.0.1
   featureIdInternal: com.unity.openxr.feature.input.metaquestplus
@@ -608,7 +608,7 @@ MonoBehaviour:
   required: 0
   customRuntimeLoaderName: 
   m_WideMotionModeEnabled: 0
-  m_ControllerDrivenHandPoses: 0
+  m_ControllerDrivenHandPoses: 1
 --- !u!114 &-3351385540238050090
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -731,7 +731,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c4b862ee14fb479fbfe5fffe655d3ed3, type: 3}
   m_Name: MetaQuestTouchProControllerProfile Android
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.Interactions.MetaQuestTouchProControllerProfile
-  m_enabled: 0
+  m_enabled: 1
   nameUi: Meta Quest Touch Pro Controller Profile
   version: 0.0.1
   featureIdInternal: com.unity.openxr.feature.input.metaquestpro
@@ -1024,44 +1024,44 @@ MonoBehaviour:
   m_Name: Standalone
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.OpenXRSettings
   features:
-  - {fileID: 5967471269227396511}
-  - {fileID: 4661175675480803708}
-  - {fileID: 8765321582130186369}
+  - {fileID: 1711777370842797952}
   - {fileID: -7014734364343431694}
+  - {fileID: -672724319571171868}
+  - {fileID: 4823877374853929929}
+  - {fileID: -4469995665684867559}
+  - {fileID: -2706209886568360246}
+  - {fileID: 2359087931973506449}
+  - {fileID: -2223340770880101882}
+  - {fileID: 3207814237843569457}
+  - {fileID: 5010057542681929677}
+  - {fileID: 8978244576220022480}
+  - {fileID: 4597109228522258817}
+  - {fileID: -4704220388100602436}
+  - {fileID: -8668925040329517803}
+  - {fileID: -8261063535028912527}
+  - {fileID: -1589646228392339791}
   - {fileID: -1902218583661295927}
-  - {fileID: 840239851187516840}
+  - {fileID: 7088398176971943237}
+  - {fileID: 5475152244242612248}
+  - {fileID: -3140650563377115411}
+  - {fileID: 8765321582130186369}
   - {fileID: 6344288568135429536}
   - {fileID: 1039241249448605594}
+  - {fileID: -6080413005942162604}
   - {fileID: -3568187865572466966}
   - {fileID: 4459710463413149285}
-  - {fileID: -4469995665684867559}
-  - {fileID: 4823877374853929929}
-  - {fileID: -6080413005942162604}
-  - {fileID: -2706209886568360246}
-  - {fileID: 8248420146697465051}
-  - {fileID: 7088398176971943237}
-  - {fileID: -4704220388100602436}
-  - {fileID: 4597109228522258817}
-  - {fileID: -2850678952515802520}
-  - {fileID: 3207814237843569457}
-  - {fileID: -672724319571171868}
-  - {fileID: 1711777370842797952}
-  - {fileID: -8261063535028912527}
-  - {fileID: 5010057542681929677}
-  - {fileID: -8668925040329517803}
-  - {fileID: -7998212882534776140}
-  - {fileID: -3140650563377115411}
-  - {fileID: 5475152244242612248}
-  - {fileID: 1211145150893337036}
-  - {fileID: 2359087931973506449}
-  - {fileID: 1336866883063208119}
-  - {fileID: 2870254543148604693}
-  - {fileID: -1589646228392339791}
-  - {fileID: 8978244576220022480}
-  - {fileID: -2223340770880101882}
   - {fileID: 1094178421461540839}
+  - {fileID: 1336866883063208119}
+  - {fileID: 4661175675480803708}
+  - {fileID: -7998212882534776140}
+  - {fileID: 840239851187516840}
+  - {fileID: 1211145150893337036}
+  - {fileID: 5967471269227396511}
+  - {fileID: -2850678952515802520}
+  - {fileID: 2870254543148604693}
+  - {fileID: 8248420146697465051}
   customLoaderName: 
-  m_renderMode: 1
+  m_renderMode: 0
   m_latencyOptimization: 0
   m_autoColorSubmissionMode: 1
   m_colorSubmissionModes:
@@ -1423,7 +1423,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f647cc0545697264a9878224faada6d5, type: 3}
   m_Name: MetaQuestFeature Android
   m_EditorClassIdentifier: Unity.XR.OpenXR.Features.MetaQuestSupport::UnityEngine.XR.OpenXR.Features.MetaQuestSupport.MetaQuestFeature
-  m_enabled: 0
+  m_enabled: 1
   nameUi: Meta Quest Support
   version: 1.0.0
   featureIdInternal: com.unity.openxr.feature.metaquest

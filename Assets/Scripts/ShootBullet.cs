@@ -8,9 +8,7 @@ public class ShootBullet : MonoBehaviour
     [SerializeField] private int maxBullet = 6;
     [SerializeField] public float shootForce;
     [SerializeField] public Transform shootPoint;
-    [SerializeField] private InventoryController inventoryController;
     [SerializeField] private AudioSource audioSource;
-    [SerializeField] private bool infiniteAmmo = false;
 
     private int currentBulletCount;
     
@@ -33,13 +31,7 @@ public class ShootBullet : MonoBehaviour
     private void ProcessShoot(OVRInput.Button triggerButton, OVRInput.Controller controller)
     {
         if (OVRInput.GetDown(triggerButton))
-        {   
-            if(!infiniteAmmo)
-            {
-                currentBulletCount--;
-                if(currentBulletCount <= 0) return;
-            }
-
+        {  
             Shoot(controller);
         }
     }
